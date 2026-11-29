@@ -57,11 +57,14 @@ novedades.
   Ferro completa con las webs que más visitas y sugiere de tus marcadores e historial.
 - **Atajos de búsqueda**: `yt gatos` busca en YouTube, `w Rust` en Wikipedia, `gh ferro` en
   GitHub. Se añaden o cambian en Personalizar.
+- **El menú ⋮** (arriba a la derecha) tiene lo de siempre: pestaña nueva, ventana privada,
+  historial, descargas, notas, imprimir, contraseñas y **Ajustes** (también con **Ctrl+,**).
 - **Ctrl+K** abre la paleta de comandos: escribe lo que quieras hacer («captura», «notas»,
   «oscuro», «pestañas»…) y pulsa Intro. Es la forma más rápida de descubrir todo lo que hace Ferro.
 - **F1** muestra todos los atajos y te deja cambiarlos.
-- **Personalizar** (abajo a la derecha en la página de inicio): tu nombre, buscador, fondo,
-  aspecto de Ferro, privacidad y comportamiento.
+- **Ajustes** (Ctrl+, o el menú ⋮): todo en un sitio. Tu nombre, buscador, fondo, aspecto,
+  privacidad y comportamiento, y accesos a contraseñas, permisos, atajos, extensiones, perfiles,
+  copia de seguridad y borrar datos.
 - **El candado** de la barra de direcciones abre los ajustes de esa web: permisos, sonido,
   ventanas emergentes, JavaScript, modo oscuro y borrar sus datos.
 
@@ -134,7 +137,16 @@ novedades.
 - **Gestos del ratón**: con el botón derecho pulsado, ← atrás, → adelante, ↑ pestaña nueva,
   ↓ cerrar, ↓↑ recargar.
 
+### Contraseñas
+- Ferro ofrece guardarlas al iniciar sesión y las rellena la próxima vez. Las guarda el motor de
+  Windows, cifradas con tu cuenta y solo en este equipo.
+- **Ajustes → Contraseñas**: ves qué webs y usuarios tienes guardados. Para **ver o copiar** una,
+  Windows te pide tu PIN, huella o cara (vale 5 minutos). Copia también el usuario con un clic.
+- Se borran todas desde ahí mismo (pide una segunda pulsación).
+
 ### A tu gusto
+- **Aspecto de las webs**: como Ferro (de serie; también tiñe los avisos del motor, como el de
+  guardar contraseña), como Windows, claro u oscuro.
 - **Aspecto de Ferro**: grafito, noche o claro, y color de acento (verdín, azul, ámbar, rosa,
   violeta).
 - **Atajos**: todos se cambian con F1.
@@ -201,6 +213,7 @@ Todos se pueden cambiar con **F1** (Cambiar → pulsa la nueva combinación). La
 | Ctrl+P / Ctrl+Mayús+P | Imprimir / guardar como PDF |
 | Ctrl+Mayús+Supr | Borrar datos de navegación |
 | F1 | Ver y cambiar los atajos |
+| Ctrl+, | Ajustes de Ferro |
 
 **Ratón**
 
