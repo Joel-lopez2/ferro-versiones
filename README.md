@@ -92,7 +92,8 @@ novedades.
 - **Volumen por pestaña**: pulsa el altavoz de la pestaña para silenciarla o bajarla a 75, 50,
   25 o 10 %. Se recuerda para esa web.
 - **Varias ventanas** (Ctrl+N o el menú ⋮): todas con tu mismo perfil, sesiones, marcadores,
-  historial y notas. Clic derecho en una pestaña → *Mover a una ventana nueva*. Al cerrar una ventana
+  historial y notas. **Arrastra una pestaña** sobre otra ventana de Ferro para llevarla allí, o
+  fuera para abrirla en una nueva (también: clic derecho → *Mover a una ventana nueva*). Al cerrar una ventana
   sus pestañas quedan en las cerradas (Ctrl+Mayús+T); si Windows se apaga con varias abiertas,
   vuelven todas.
 - **Espacios de trabajo**: el botón de cuadritos de la tira guarda tus pestañas con un nombre
@@ -112,6 +113,11 @@ novedades.
   se abren directamente en modo lectura.
 - **Buscar en la página** (Ctrl+F): con el número de coincidencias; F3 y Mayús+F3 saltan.
 
+### Historial
+- **Ctrl+H**: por días, con buscador. Filtra por *Hoy*, *Ayer* o *Últimos 7 días*, o solo una web
+  (el globo de cada fila). En cada día: *Abrir sus páginas* o *Borrar el día*; en una web, *Borrar
+  todo de esa web*.
+
 ### Apuntar y guardar
 - **Notas** (Ctrl+Mayús+Y): apunta algo mientras navegas. La nota guarda la web y, si tenías
   texto seleccionado, lo cita. Búscalas, edítalas o cópialas desde Ctrl+K → *Mis notas*.
@@ -122,6 +128,9 @@ novedades.
 - **Imprimir** (Ctrl+P) y **guardar como PDF** (Ctrl+Mayús+P, en Descargas).
 - **Enviar al móvil**: el botón del código QR muestra uno con la dirección para abrirla en el teléfono.
 - **Descargas** (Ctrl+J): con progreso, pausa, reanudar y cancelar; nunca sobrescribe un archivo.
+- **Sincronizar con tus otros equipos** (Ajustes): elige una carpeta que ya se sincronice (OneDrive,
+  Google Drive, Dropbox…) y tus marcadores, notas, lista de lectura y ajustes serán los mismos en
+  todos tus PCs. Sin cuentas ni servidores; si cambias algo en los dos a la vez, las listas se juntan.
 - **Copia de seguridad** (panel Importar o Ctrl+K): guarda en un archivo tus ajustes, atajos,
   marcadores, notas, ajustes por sitio, zoom y lista de lectura, y recupéralos en otro equipo.
 
@@ -155,8 +164,9 @@ novedades.
   violeta).
 - **Atajos**: todos se cambian con F1.
 - **Zoom por web**: se recuerda para cada sitio; púlsalo en la barra para volver al 100 %.
-- **Página de inicio** propia: reloj, saludo, buscador, tus accesos, lo visto hace poco y el
-  resumen de lo que Ferro ha bloqueado esta semana.
+- **Página de inicio** propia: reloj, saludo, buscador, **tu día** (el tiempo de tu ciudad, los
+  recordatorios de hoy, tus notas y lo pendiente de leer), tus accesos, lo visto hace poco, el
+  resumen de lo bloqueado esta semana y, si quieres, la **foto del día** de fondo.
 - **Perfiles**: varios Ferro separados (trabajo, personal…), cada uno con sus datos y su color.
 - **Ventana privada** (Ctrl+Mayús+N): no guarda historial ni datos al cerrarla.
 - **Extensiones de Chrome** desempaquetadas (bloqueadores y similares), desde el panel.
@@ -250,7 +260,9 @@ Todos se pueden cambiar con **F1** (Cambiar → pulsa la nueva combinación). La
 - **Ninguna web puede manejar Ferro**: los atajos los lee Ferro del teclado y no de la página, y la
   barra de direcciones muestra siempre la dirección real.
 - **Sin cuenta y sin telemetría**. Ferro solo se conecta a internet por su cuenta para las listas de
-  filtros, para buscar versiones nuevas y, cuando tú lo pides, para traducir o definir.
+  filtros, para buscar versiones nuevas y, si los activas, para el tiempo (Open-Meteo, solo las
+  coordenadas de tu ciudad) y la foto del día (Bing); y cuando tú lo pides, para traducir o definir.
+  La sincronización usa tu propia carpeta: Ferro no tiene servidores.
 - **Tu resumen de privacidad** en la página de inicio: bloqueos de hoy y de la semana y quién más
   intenta seguirte.
 
