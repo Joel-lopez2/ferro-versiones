@@ -91,6 +91,10 @@ novedades.
   para repartir el ancho.
 - **Volumen por pestaña**: pulsa el altavoz de la pestaña para silenciarla o bajarla a 75, 50,
   25 o 10 %. Se recuerda para esa web.
+- **Varias ventanas** (Ctrl+N o el menú ⋮): todas con tu mismo perfil, sesiones, marcadores,
+  historial y notas. Clic derecho en una pestaña → *Mover a una ventana nueva*. Al cerrar una ventana
+  sus pestañas quedan en las cerradas (Ctrl+Mayús+T); si Windows se apaga con varias abiertas,
+  vuelven todas.
 - **Espacios de trabajo**: el botón de cuadritos de la tira guarda tus pestañas con un nombre
   (Trabajo, Casa…) y cambia entre ellos.
 - **Al volver a abrir Ferro** vuelven tus pestañas y grupos. Ctrl+Mayús+T recupera las cerradas,
@@ -176,6 +180,7 @@ Todos se pueden cambiar con **F1** (Cambiar → pulsa la nueva combinación). La
 | Ctrl+Tab / Ctrl+Mayús+Tab | Pestaña siguiente / anterior |
 | Ctrl+Mayús+A | Buscar pestañas (abiertas y cerradas) |
 | Ctrl+Mayús+G | Ver todas las pestañas |
+| Ctrl+N | Nueva ventana |
 | Ctrl+Mayús+N | Ventana privada |
 | Ctrl+Mayús+M | Cambiar de perfil |
 
