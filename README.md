@@ -83,6 +83,11 @@ novedades.
 - **Todas las pestañas** (Ctrl+Mayús+G o el botón de cuadritos): miniaturas de todas,
   agrupadas, con botones para **cerrar las repetidas** o las que **llevan 3 días sin usarse**.
 - **Pestaña ya abierta**: si escribes una web que ya tienes abierta, Ferro te lleva a ella.
+- **Buscar en todas las pestañas** (Ctrl+Mayús+F): escribe una palabra y verás en qué pestañas aparece,
+  con un trozo de texto; púlsalo para ir allí con la palabra ya buscada.
+- **Avísame si cambia**: clic derecho → *Avísame si cambia* (cada 15 min, hora, 6 h o día). Ferro mira
+  esa página y te avisa con una notificación si cambia (precios, entradas, convocatorias…). Las
+  vigiladas, con qué cambió, están en Ctrl+Mayús+G. Funciona con páginas públicas (sin iniciar sesión).
 - **Recordatorios**: clic derecho → *Recuérdamela* (dentro de 1 hora, esta tarde, mañana o en
   una semana). La pestaña se cierra y vuelve sola a esa hora con un aviso de Windows. Las
   pendientes se ven en Ctrl+Mayús+G.
@@ -204,6 +209,7 @@ Todos se pueden cambiar con **F1** (Cambiar → pulsa la nueva combinación). La
 | F5 | Recargar |
 | Ctrl+K | Paleta de comandos |
 | Ctrl+F / F3 / Mayús+F3 | Buscar en la página / siguiente / anterior |
+| Ctrl+Mayús+F | Buscar en todas las pestañas abiertas |
 | Ctrl + «+» / Ctrl + «−» / Ctrl+0 | Más zoom / menos zoom / 100 % (también Ctrl+rueda) |
 
 **Leer, guardar y apuntar**
@@ -251,6 +257,9 @@ Todos se pueden cambiar con **F1** (Cambiar → pulsa la nueva combinación). La
 - **Avisos de cookies**: pulsa *Rechazar*; si no hay botón de rechazar, oculta el aviso.
   Nunca acepta.
 - **Enlaces limpios**: quita los parámetros de rastreo antes de abrir una dirección.
+- **Protección contra la huella digital**: las webs no pueden reconocer tu equipo por el lienzo (canvas),
+  la tarjeta gráfica (WebGL), el audio o el número de núcleos: reciben datos genéricos o con un ruido
+  mínimo, distinto en cada web y cada sesión. Se quita en una web desde el candado si algo falla.
 - **Señal GPC**: pide a las webs que no vendan ni compartan tus datos.
 - **Solo HTTPS**: abre las webs en su versión cifrada; si no la tienen, te avisa y decides tú.
 - **Prevención de rastreo estricta** del motor y **SmartScreen** activo contra webs y descargas
