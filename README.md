@@ -87,8 +87,9 @@ novedades.
   una semana). La pestaña se cierra y vuelve sola a esa hora con un aviso de Windows. Las
   pendientes se ven en Ctrl+Mayús+G.
 - **Pestañas verticales**: en Personalizar, las pestañas pasan a una columna a la izquierda.
-- **Vista dividida**: clic derecho → *Ver junto a la pestaña actual*. Arrastra la separación
-  para repartir el ancho.
+- **Vista dividida** (doble pantalla en columna): arrastra una pestaña hacia abajo y suéltala en la
+  mitad izquierda o derecha de la página, o clic derecho → *Ver junto a la pestaña actual*. Arrastra
+  la separación para repartir el ancho.
 - **Volumen por pestaña**: pulsa el altavoz de la pestaña para silenciarla o bajarla a 75, 50,
   25 o 10 %. Se recuerda para esa web.
 - **Varias ventanas** (Ctrl+N o el menú ⋮): todas con tu mismo perfil, sesiones, marcadores,
